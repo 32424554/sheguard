@@ -1,12 +1,10 @@
-
 import Link from "next/link";
 import { Shield, Heart, MapPin, Bell, Clock, Users, Lock, CheckCircle } from "lucide-react";
 
 export default function LandingPage() {
   return (
     <main className="min-h-screen bg-gradient-to-b from-pink-50 via-white to-purple-50 text-slate-900">
-
-      {/* ───── NAVBAR ───── */}
+      {/* Navbar */}
       <nav className="sticky top-0 z-50 backdrop-blur-md bg-white/70 border-b border-pink-100">
         <div className="max-w-6xl mx-auto flex items-center justify-between px-6 py-4">
           <div className="flex items-center gap-2">
@@ -22,7 +20,7 @@ export default function LandingPage() {
             </Link>
             <Link
               href="/register"
-              className="px-5 py-2 rounded-full bg-gradient-to-r from-pink-500 to-rose-500 text-white text-sm font-semibold shadow-lg shadow-pink-200 hover:shadow-pink-300 transition"
+              className="px-5 py-2 rounded-full bg-gradient-to-r from-pink-500 to-rose-500 text-white text-sm font-semibold shadow-lg shadow-pink-200"
             >
               Get Started
             </Link>
@@ -30,7 +28,7 @@ export default function LandingPage() {
         </div>
       </nav>
 
-      {/* ───── HERO ───── */}
+      {/* Hero */}
       <section className="relative overflow-hidden">
         <div className="absolute top-20 -left-20 w-96 h-96 bg-pink-200/40 rounded-full blur-3xl" />
         <div className="absolute bottom-0 -right-20 w-96 h-96 bg-purple-200/40 rounded-full blur-3xl" />
@@ -59,13 +57,13 @@ export default function LandingPage() {
             <div className="mt-8 flex flex-col sm:flex-row gap-3">
               <Link
                 href="/register"
-                className="px-8 py-4 rounded-full bg-gradient-to-r from-pink-500 to-rose-500 text-white font-semibold shadow-xl shadow-pink-200 hover:shadow-pink-300 transition text-center"
+                className="px-8 py-4 rounded-full bg-gradient-to-r from-pink-500 to-rose-500 text-white font-semibold shadow-xl shadow-pink-200 text-center"
               >
                 Get Started
               </Link>
               <Link
                 href="#features"
-                className="px-8 py-4 rounded-full bg-white border border-pink-200 text-purple-900 font-semibold hover:bg-pink-50 transition text-center"
+                className="px-8 py-4 rounded-full bg-white border border-pink-200 text-purple-900 font-semibold text-center"
               >
                 Explore Safety Features
               </Link>
@@ -81,7 +79,7 @@ export default function LandingPage() {
             </div>
           </div>
 
-          {/* Product mockup */}
+          {/* Phone mockup */}
           <div className="relative">
             <div className="relative mx-auto w-72 h-[560px] rounded-[3rem] bg-gradient-to-b from-purple-900 to-purple-950 p-3 shadow-2xl shadow-purple-300/50">
               <div className="w-full h-full rounded-[2.5rem] bg-gradient-to-b from-pink-50 to-white overflow-hidden flex flex-col">
@@ -107,7 +105,7 @@ export default function LandingPage() {
         </div>
       </section>
 
-      {/* ───── FEATURES ───── */}
+      {/* Features */}
       <section id="features" className="py-20 px-6">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-14">
@@ -121,41 +119,14 @@ export default function LandingPage() {
 
           <div className="grid md:grid-cols-3 gap-6">
             {[
-              {
-                icon: <Bell className="w-6 h-6" />,
-                title: "One-tap SOS",
-                desc: "Press and hold to trigger an emergency. Contacts are alerted with your live location instantly.",
-              },
-              {
-                icon: <MapPin className="w-6 h-6" />,
-                title: "Live Location Sharing",
-                desc: "Trusted contacts follow your GPS on a private map with a secure, expiring link.",
-              },
-              {
-                icon: <Users className="w-6 h-6" />,
-                title: "Emergency Contacts",
-                desc: "Notify family and friends via SMS and email. See real delivery status.",
-              },
-              {
-                icon: <Clock className="w-6 h-6" />,
-                title: "Safety Timer",
-                desc: "Set a deadline. If you miss it, your contacts are notified automatically.",
-              },
-              {
-                icon: <MapPin className="w-6 h-6" />,
-                title: "Nearby Safe Places",
-                desc: "Find police stations, hospitals, and pharmacies around you — with directions.",
-              },
-              {
-                icon: <Lock className="w-6 h-6" />,
-                title: "Private by Design",
-                desc: "Encrypted, expiring links. Location stops the moment the incident ends.",
-              },
+              { icon: <Bell className="w-6 h-6" />, title: "One-tap SOS", desc: "Press and hold to trigger an emergency. Contacts are alerted with your live location instantly." },
+              { icon: <MapPin className="w-6 h-6" />, title: "Live Location Sharing", desc: "Trusted contacts follow your GPS on a private map with a secure, expiring link." },
+              { icon: <Users className="w-6 h-6" />, title: "Emergency Contacts", desc: "Notify family and friends via SMS and email. See real delivery status." },
+              { icon: <Clock className="w-6 h-6" />, title: "Safety Timer", desc: "Set a deadline. If you miss it, your contacts are notified automatically." },
+              { icon: <MapPin className="w-6 h-6" />, title: "Nearby Safe Places", desc: "Find police stations, hospitals, and pharmacies around you — with directions." },
+              { icon: <Lock className="w-6 h-6" />, title: "Private by Design", desc: "Encrypted, expiring links. Location stops the moment the incident ends." },
             ].map((f, i) => (
-              <div
-                key={i}
-                className="p-6 rounded-3xl bg-white/70 backdrop-blur border border-pink-100 hover:border-pink-300 hover:shadow-xl hover:shadow-pink-100 transition"
-              >
+              <div key={i} className="p-6 rounded-3xl bg-white/70 backdrop-blur border border-pink-100 hover:border-pink-300 hover:shadow-xl hover:shadow-pink-100 transition">
                 <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-pink-500 to-rose-500 text-white flex items-center justify-center mb-4">
                   {f.icon}
                 </div>
@@ -167,7 +138,7 @@ export default function LandingPage() {
         </div>
       </section>
 
-      {/* ───── HOW IT WORKS ───── */}
+      {/* How it works */}
       <section className="py-20 px-6 bg-gradient-to-b from-transparent via-pink-50/50 to-transparent">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold text-purple-950 text-center mb-14">
@@ -181,10 +152,7 @@ export default function LandingPage() {
               { n: "4", t: "They see your live location", d: "Real-time GPS updates on a private map." },
               { n: "5", t: "Mark yourself safe", d: "Location sharing stops. Contacts are told you're okay." },
             ].map((s, i) => (
-              <div
-                key={i}
-                className="flex gap-5 p-5 rounded-2xl bg-white/70 backdrop-blur border border-pink-100"
-              >
+              <div key={i} className="flex gap-5 p-5 rounded-2xl bg-white/70 backdrop-blur border border-pink-100">
                 <div className="flex-shrink-0 w-10 h-10 rounded-full bg-gradient-to-br from-pink-500 to-rose-500 text-white font-bold flex items-center justify-center">
                   {s.n}
                 </div>
@@ -198,63 +166,7 @@ export default function LandingPage() {
         </div>
       </section>
 
-      {/* ───── PRIVACY ───── */}
-      <section className="py-20 px-6">
-        <div className="max-w-4xl mx-auto text-center">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-purple-100 text-purple-800 text-sm font-medium mb-6">
-            <Lock className="w-4 h-4" /> Your privacy is sacred
-          </div>
-          <h2 className="text-3xl md:text-4xl font-bold text-purple-950">
-            Your location is never public
-          </h2>
-          <p className="mt-4 text-purple-900/70 max-w-2xl mx-auto">
-            Tracking links are cryptographically random, expire automatically, and can be
-            revoked by you. We never sell your data, and never share it with advertisers.
-          </p>
-        </div>
-      </section>
-
-      {/* ───── FAQ ───── */}
-      <section className="py-20 px-6">
-        <div className="max-w-3xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold text-purple-950 text-center mb-12">
-            Questions, answered
-          </h2>
-          <div className="space-y-4">
-            {[
-              {
-                q: "Does SHEGUARD work without an internet connection?",
-                a: "SOS requires a connection to alert your contacts. If offline, your last known location is preserved and alerts are sent as soon as you reconnect.",
-              },
-              {
-                q: "Who can see my location?",
-                a: "Only the contacts you added, and only while an emergency is active. The link expires automatically — typically in 12 hours.",
-              },
-              {
-                q: "Is my location stored forever?",
-                a: "No. Location history is deleted when an incident is resolved, or after a short retention period.",
-              },
-              {
-                q: "Can I delete my account and data?",
-                a: "Yes, anytime from Settings. Deletion is permanent and immediate.",
-              },
-            ].map((faq, i) => (
-              <details
-                key={i}
-                className="group p-5 rounded-2xl bg-white/70 backdrop-blur border border-pink-100 cursor-pointer"
-              >
-                <summary className="font-semibold text-purple-950 list-none flex justify-between items-center">
-                  {faq.q}
-                  <span className="text-pink-500 group-open:rotate-45 transition">+</span>
-                </summary>
-                <p className="mt-3 text-sm text-purple-900/70 leading-relaxed">{faq.a}</p>
-              </details>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ───── CTA ───── */}
+      {/* CTA */}
       <section className="py-20 px-6">
         <div className="max-w-3xl mx-auto text-center p-12 rounded-3xl bg-gradient-to-br from-pink-500 via-rose-500 to-purple-600 text-white shadow-2xl shadow-pink-200">
           <h2 className="text-3xl md:text-4xl font-bold">Ready to feel safer?</h2>
@@ -263,14 +175,14 @@ export default function LandingPage() {
           </p>
           <Link
             href="/register"
-            className="inline-block mt-8 px-8 py-4 rounded-full bg-white text-pink-600 font-semibold shadow-lg hover:shadow-xl transition"
+            className="inline-block mt-8 px-8 py-4 rounded-full bg-white text-pink-600 font-semibold shadow-lg"
           >
             Create your free account
           </Link>
         </div>
       </section>
 
-      {/* ───── FOOTER ───── */}
+      {/* Footer */}
       <footer className="border-t border-pink-100 py-10 px-6">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-purple-900/60">
           <div className="flex items-center gap-2">
